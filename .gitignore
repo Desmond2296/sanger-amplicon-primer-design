@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local secrets / env
+.env
+
+# Script outputs
+output/
+*_amplicons.csv
+*_order.csv
+*_primers.fasta
+*_ispcr_query.tsv
+*_ispcr_hits.bed
